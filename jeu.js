@@ -307,6 +307,7 @@ $("btn-abandon").onclick = () => {
   if (salonRef) salonRef.update({ abandon: true });
   else { partie.fini = true; montrerFin(null, true); }
 };
+if (!window.FIREBASE_CONFIG) $("btn-salon").hidden = true; // solo uniquement tant que Firebase n'est pas configuré
 $("btn-salon").onclick = () => ($("panneau-salon").hidden = !$("panneau-salon").hidden);
 $("btn-creer").onclick = creerSalon;
 $("btn-rejoindre").onclick = () => rejoindreSalon($("code-salon").value);
