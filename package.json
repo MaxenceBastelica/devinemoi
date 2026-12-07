@@ -1,0 +1,7 @@
+{
+  "name": "devinemoi",
+  "private": true,
+  "scripts": {
+    "dev": "npx --yes http-server . -p 8080 -c-1 -o"
+  }
+}

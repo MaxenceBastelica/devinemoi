@@ -1,0 +1,42 @@
+:root { --fond:#14121c; --carte:#1f1c2b; --texte:#ece9f5; --doux:#9a94b0; --accent:#ff7a45; --bord:#2e2a3f; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--fond); color:var(--texte); font:16px/1.5 system-ui, sans-serif; }
+header { text-align:center; padding:28px 16px 8px; }
+h1 { margin:0; font-size:2.6rem; letter-spacing:.02em; background:linear-gradient(90deg,#5ab0ff,#ff7a45); -webkit-background-clip:text; background-clip:text; color:transparent; }
+.sous-titre { margin:4px 0 0; color:var(--doux); }
+main { max-width:760px; margin:0 auto; padding:16px; }
+button { background:var(--accent); color:#fff; border:0; border-radius:8px; padding:9px 14px; font:inherit; font-weight:600; cursor:pointer; }
+button:hover { filter:brightness(1.1); }
+button.discret { background:transparent; color:var(--doux); border:1px solid var(--bord); }
+input { background:var(--carte); color:var(--texte); border:1px solid var(--bord); border-radius:8px; padding:9px 12px; font:inherit; }
+#barre { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; margin-bottom:12px; }
+.boutons { display:flex; gap:8px; flex-wrap:wrap; }
+#info-partie span { margin-right:12px; color:var(--doux); }
+#mode { color:var(--texte) !important; font-weight:600; }
+#panneau-salon, #bandeau-salon { background:var(--carte); border:1px solid var(--bord); border-radius:12px; padding:14px; margin-bottom:12px; }
+#panneau-salon label { display:block; margin-bottom:10px; }
+.ligne { display:flex; gap:8px; align-items:center; flex-wrap:wrap; }
+#code-salon { width:90px; text-transform:uppercase; }
+#bandeau-salon { display:flex; gap:12px; align-items:center; flex-wrap:wrap; }
+#bandeau-salon[hidden], #panneau-salon[hidden], #victoire[hidden] { display:none; }
+#code-affiche { font-size:1.3rem; letter-spacing:.15em; color:var(--accent); }
+#joueurs { color:var(--doux); flex:1; }
+#form-essai { display:flex; gap:8px; }
+#saisie { flex:1; font-size:1.15rem; }
+#message { min-height:1.5em; color:var(--doux); margin:8px 0; }
+#victoire { background:linear-gradient(135deg,#3a2a12,#2a1830); border:1px solid var(--accent); border-radius:12px; padding:16px; margin-bottom:14px; }
+#victoire h2 { margin:0 0 6px; }
+#tableau { width:100%; border-collapse:collapse; }
+#tableau th { text-align:left; color:var(--doux); font-weight:500; font-size:.85rem; padding:6px; border-bottom:1px solid var(--bord); }
+#tableau td { padding:6px; border-bottom:1px solid var(--bord); }
+#dernier tr { background:#2a2540; }
+#dernier td { border-bottom:2px solid var(--accent); }
+td.mot { font-weight:600; }
+.jauge { position:relative; width:160px; height:14px; background:var(--carte); border-radius:7px; overflow:hidden; }
+.jauge div { height:100%; background:linear-gradient(90deg,#5ab0ff,#ffb545,#ff4545); }
+.jauge span { position:absolute; inset:0; font-size:.72rem; line-height:14px; text-align:center; }
+.trouve td { color:#ffd36b; }
+.col-joueur { color:var(--doux); }
+body:not(.multi) .col-joueur { display:none; }
+.petit { font-size:.85rem; color:var(--doux); }
+footer { text-align:center; padding:24px; }
